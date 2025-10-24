@@ -1,0 +1,6 @@
+@tl2_tp7_2025_carlitos0707_HostAddress = http://localhost:5279
+
+GET {{tl2_tp7_2025_carlitos0707_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
