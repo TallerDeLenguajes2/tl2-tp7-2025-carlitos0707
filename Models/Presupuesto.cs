@@ -1,6 +1,6 @@
 namespace Presupuestos;
 
-using Productos;
+using PresupuestosDetalles;
 
 public class Presupuesto
 {
@@ -36,11 +36,4 @@ public class Presupuesto
         return cant;
     }
 
-}
-
-
-public class DetallePresupuesto
-{
-    public int Cantidad { get; set; }
-    public Producto producto { get; set; }
 }

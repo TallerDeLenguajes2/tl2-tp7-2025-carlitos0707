@@ -39,4 +39,12 @@ public class ProductosController : ControllerBase
         repositorio.Delete(id);
         return Ok();
     }
+
+    [HttpPost("InsertarProducto")]
+
+    public IActionResult InsertarProducto(Producto producto)
+    {
+        repositorio.Insertar(producto);
+        return Ok();
+    }
 }
