@@ -3,7 +3,7 @@ namespace PresupuestosRepository;
 using System.Data.SqlTypes;
 using Microsoft.Data.Sqlite;
 using Presupuestos;
-
+using PresupuestosDetalles;
 
 public interface IPresupuestoRepository
 {
